@@ -1,0 +1,6 @@
+{
+  "name": "STATSMETHODOLOGY — ที่ปรึกษางานวิจัยและวิเคราะห์ข้อมูลทางสถิติ",
+  "description": "บริการปรึกษางานวิจัย วิทยานิพนธ์ IS ระดับปริญญาตรี–โท–เอก และวิเคราะห์ข้อมูล SPSS, AMOS, EVIEWS, STATA ทั้งภาษาไทยและอังกฤษ ส่งงานด่วนภายใน 24 ชม.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
